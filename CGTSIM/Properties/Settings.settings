@@ -1,0 +1,113 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="CGTSIM.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="ServeurLDAP" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">csim.qc.ca</Value>
+    </Setting>
+    <Setting Name="StartingForm" Type="System.String" Scope="Application">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="CourrielResponsable" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">yves.foucher@cgtsim.qc.ca</Value>
+    </Setting>
+    <Setting Name="ReportFolder" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Rapports</Value>
+    </Setting>
+    <Setting Name="Responsable" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Yves Foucher</Value>
+    </Setting>
+    <Setting Name="Location" Type="System.Drawing.Point" Scope="User">
+      <Value Profile="(Default)">0, 0</Value>
+    </Setting>
+    <Setting Name="Size" Type="System.Drawing.Size" Scope="User">
+      <Value Profile="(Default)">0, 0</Value>
+    </Setting>
+    <Setting Name="WindowState" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">0</Value>
+    </Setting>
+    <Setting Name="CurrentDataSource" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="Documentation" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">D:\Travail\Appl_VS2012\Documentation\Complements\GuideUtilisationComplementsTFP_V2.pdf.lnk</Value>
+    </Setting>
+    <Setting Name="LienCourant" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="FormatFile" Type="System.String" Scope="User">
+      <Value Profile="(Default)">D:\Travail\Appl_VS2012\Applications\Complements\CGTSIM\FormatFiles\FichierDPE.fmt</Value>
+    </Setting>
+    <Setting Name="AncienneVille" Type="System.String" Scope="User">
+      <Value Profile="(Default)">'01','08','11','12','16','17','18','19','21','24','25','26','27','28','30'</Value>
+    </Setting>
+    <Setting Name="DuplicataDocument" Type="System.String" Scope="User">
+      <Value Profile="(Default)">G:\T_Commun\TaxesAnnuelles;G:\T_Commun\RelevesArchives</Value>
+    </Setting>
+    <Setting Name="SmtpServer" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">courrier.csim.qc.ca</Value>
+    </Setting>
+    <Setting Name="CourrielTaxe" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">taxesco@cgtsim.qc.ca</Value>
+    </Setting>
+    <Setting Name="DocumentAide" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Documentation\AvisDeRappel.pdf</Value>
+    </Setting>
+    <Setting Name="GroupFolder" Type="System.String" Scope="User">
+      <Value Profile="(Default)">G:\T_Facturation\Certificats\MTL</Value>
+    </Setting>
+    <Setting Name="DefaultDir" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">D:\Travail\Complement</Value>
+    </Setting>
+    <Setting Name="NomProcureur" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">COMITÉ DE GESTION DE LA TAXE SCOLAIRE; DE L'ÎLE DE MONTRÉAL</Value>
+    </Setting>
+    <Setting Name="PathDirectoryCibleCourrierCertifie" Type="System.String" Scope="User">
+      <Value Profile="(Default)">D:\Travail\Complement\CourrierCertifie</Value>
+    </Setting>
+    <Setting Name="RepertoireRappel" Type="System.String" Scope="User">
+      <Value Profile="(Default)">D:\Travail\Complement</Value>
+    </Setting>
+    <Setting Name="PathExportCertifPresidentPDF" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">C:\Temp</Value>
+    </Setting>
+    <Setting Name="ExternalApp" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">ExternalApp</Value>
+    </Setting>
+    <Setting Name="Path_RoleXml_Loc" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">G:\Informatique\_Sources\Role</Value>
+    </Setting>
+    <Setting Name="NomHuissier" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">PAQUETTE &amp; ASSOCIES, S.E.N.C.R.L.;HP-0022</Value>
+    </Setting>
+    <Setting Name="SqlTempDir" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\SqlTemp</Value>
+    </Setting>
+    <Setting Name="ExtractedPDF" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Temp</Value>
+    </Setting>
+    <Setting Name="ConnectionString" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;ConnectionString&gt;Data Source={0};Initial Catalog=Complements;Persist Security Info=True;User ID={1};Password={2}&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;System.Data.SqlClient&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">Data Source={0};Initial Catalog=Complements;Persist Security Info=True;User ID={1};Password={2}</Value>
+    </Setting>
+    <Setting Name="LienTFP" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;string&gt;[ZCHAMPION].[TFPCHAMP]&lt;/string&gt;
+  &lt;string&gt;[ZMAATTHOT\CGTSIM].[TFPREL]&lt;/string&gt;
+  &lt;string&gt;[VLAMBADAS\CGTSIM].[TFPINTERIM]&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="DataSource" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;string&gt;ZPUPUSAS\CGTSIM&lt;/string&gt;
+  &lt;string&gt;VJURIDIC\CGTSIM&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

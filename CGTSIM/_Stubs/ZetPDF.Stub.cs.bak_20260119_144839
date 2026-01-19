@@ -1,0 +1,7 @@
+﻿namespace ZetPDF
+{
+    // Minimal placeholder to unblock compilation
+    public static class ZetPdf
+    {
+    }
+}

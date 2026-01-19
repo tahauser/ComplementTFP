@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11121.172
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ComplementsTFP", "CGTSIM\ComplementsTFP.csproj", "{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Controls", "CGTSIM\Librairies\Controls\Controls\Controls.csproj", "{7E78D78D-43E8-437F-862B-41E523BFB082}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomDateTimePicker", "CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\CustomDateTimePicker.csproj", "{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Forms", "CGTSIM\Librairies\Forms\Forms\Forms.csproj", "{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{7E78D78D-43E8-437F-862B-41E523BFB082} = {7E78D78D-43E8-437F-862B-41E523BFB082}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}.Release|x86.ActiveCfg = Release|Any CPU
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Debug|x86.ActiveCfg = Debug|x86
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Debug|x86.Build.0 = Debug|x86
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Release|x86.ActiveCfg = Release|x86
+		{7E78D78D-43E8-437F-862B-41E523BFB082}.Release|x86.Build.0 = Release|x86
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Debug|x86.ActiveCfg = Debug|x86
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Debug|x86.Build.0 = Debug|x86
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Release|x86.ActiveCfg = Release|x86
+		{E9AC2479-6035-49B2-9BE5-AE9160C8E8A7}.Release|x86.Build.0 = Release|x86
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Debug|x86.ActiveCfg = Debug|x86
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Debug|x86.Build.0 = Debug|x86
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Release|x86.ActiveCfg = Release|x86
+		{6ECFE49A-58A2-42CD-A6C6-3DE93A96B9BF}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9BE16C43-53E2-48D5-9655-0E54E9963729}
+	EndGlobalSection
+EndGlobal

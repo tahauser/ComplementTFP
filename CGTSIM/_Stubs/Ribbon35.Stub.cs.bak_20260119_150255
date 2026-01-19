@@ -1,0 +1,104 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.ComponentModel;
+using System.Windows.Forms;
+
+// AUTO-GENERATED STUBS - compile only (do not rely on runtime behavior)
+#nullable enable
+
+namespace System.Windows.Forms
+{
+}
+
+namespace System.Windows.Forms
+{
+    // Minimal Ribbon placeholders used by Designer code
+    public class Ribbon : Control { }
+
+    public class RibbonTab : Control { }
+
+    public class RibbonPanel : Control { }
+
+    public class RibbonButton : Control { }
+
+    public class RibbonLabel : Control { }
+
+    public class RibbonOrbMenuItem : ToolStripMenuItem { }
+
+    public class RibbonOrbOptionButton : ToolStripMenuItem { }
+}
+
+
+// <AUTO-STUB:RIBBON35_API>
+namespace System.Windows.Forms
+{
+    // Minimal enums referenced in designer/code
+    public enum RibbonOrbStyle { Office_2010, Office_2013, Custom }
+    public enum RibbonTheme { Normal, Blue, Green, Purple, Black }
+    public enum RibbonArrowDirection { Left, Right, Up, Down }
+    public enum RibbonElementSizeMode { Compact, Medium, Large }
+
+    public class Ribbon
+    {
+        public bool CaptionBarVisible { get; set; }
+        public bool Minimized { get; set; }
+
+        public object OrbDropDown { get; set; }
+        public Image OrbImage { get; set; }
+        public RibbonOrbStyle OrbStyle { get; set; }
+        public string OrbText { get; set; }
+
+        public Font RibbonTabFont { get; set; }
+
+        public IList<RibbonTab> Tabs { get; } = new List<RibbonTab>();
+        public Padding TabsMargin { get; set; }
+
+        public RibbonTheme ThemeColor { get; set; }
+
+        // Compile blockers seen in FormChild
+        public RibbonTab ActiveTab { get; set; }
+        public void ActivateNextTab() { }
+        public void ActivatePreviousTab() { }
+    }
+
+    public class RibbonItem { }
+
+    public class RibbonTab : RibbonItem
+    {
+        public IList<RibbonPanel> Panels { get; } = new List<RibbonPanel>();
+    }
+
+    public class RibbonPanel : RibbonItem
+    {
+        public bool ButtonMoreVisible { get; set; }
+        public bool ButtonMoreEnabled { get; set; }
+        public IList<RibbonItem> Items { get; } = new List<RibbonItem>();
+    }
+
+    public class RibbonButton : RibbonItem
+    {
+        public Image Image { get; set; }
+        public Image SmallImage { get; set; }
+        public RibbonElementSizeMode MaxSizeMode { get; set; }
+        public string ToolTip { get; set; }
+
+        // Compile blockers seen in FormChild
+        public void PerformClick() { }
+    }
+
+    public class RibbonOrbMenuItem : RibbonItem
+    {
+        public RibbonArrowDirection DropDownArrowDirection { get; set; }
+        public Image SmallImage { get; set; }
+        public bool AltKey { get; set; }
+    }
+
+    public class RibbonOrbOptionButton : RibbonItem
+    {
+        public Image SmallImage { get; set; }
+    }
+}
+// </AUTO-STUB:RIBBON35_API>
+
+

@@ -1,0 +1,28 @@
+﻿// AUTO-GENERATED STUBS - compile only (do not rely on runtime behavior)
+#nullable enable
+using System;
+
+namespace DataGridViewFormattedElements
+{
+}
+using System.Windows.Forms;
+
+public class DataGridViewFormattedElements : DataGridView
+{
+    // Designer refers to: DataGridViewFormattedElements.DataGridViewFormattedColumn
+    public class DataGridViewFormattedColumn : DataGridViewTextBoxColumn
+    {
+    }
+}
+
+
+// <AUTO-STUB:DGV_FORMATTED_API>
+namespace DataGridViewFormattedElements
+{
+    public class DataGridViewFormattedColumn
+    {
+        public string? Mask { get; set; }
+    }
+}
+// </AUTO-STUB:DGV_FORMATTED_API>
+

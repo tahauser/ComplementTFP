@@ -1,0 +1,9 @@
+11.0
+
+5
+
+1	SQLCHAR	0	22	""	1	filler1		Latin1_general_CI_AI
+2	SQLCHAR	0	20	""	2	reference	Latin1_general_CI_AI
+3	SQLCHAR	0	11	""	3	montant		Latin1_general_CI_AI
+4	SQLCHAR	0	44	""	4	filler2		Latin1_general_CI_AI
+5	SQLCHAR	0	103	"\r\n"	5	nom		Latin1_general_CI_AI
