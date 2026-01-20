@@ -1,0 +1,12 @@
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDateTimePicker.csproj.AssemblyReference.cache
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDateTimePicker.DateTimePicker.resources
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDateTimePicker.Properties.Resources.resources
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDateTimePicker.csproj.GenerateResource.cache
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDateTimePicker.csproj.CoreCompileInputs.cache
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\bin\Debug\CustomDateTimePicker.dll
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\bin\Debug\CustomDateTimePicker.pdb
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDateTimePicker.dll
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDateTimePicker.pdb
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\bin\Debug\Controls.dll
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\bin\Debug\Controls.pdb
+C:\Dev\02_ComplementTFP\Complements - 2025-12-13\CGTSIM\Librairies\DateTimePicker\CustomDateTimePicker\obj\Debug\CustomDa.5FD647C5.Up2Date
