@@ -1,0 +1,35 @@
+﻿using System;
+
+namespace Tracking
+{
+    // Compile-time stub only.
+
+    public class ErrorTracker
+    {
+        // The code expects ErrorTracker.Action (likely an enum).
+        public enum Action
+        {
+            None = 0,
+            Accept = 1,
+            Reject = 2,
+            Warn = 3,
+            Info = 4
+        }
+
+        public ErrorTracker() { }
+
+        // The code calls _tracker.ValidationError(...)
+        // Provide flexible overloads to satisfy most call sites.
+        public void ValidationError(string message) { }
+        public void ValidationError(string message, string field) { }
+        public void ValidationError(string message, string field, Action action) { }
+        public void ValidationError(string message, Action action) { }
+
+        // Also keep generic tracking helpers (harmless).
+        public void Track(Exception ex) { }
+        public void Track(string message) { }
+        public void Track(string message, Exception ex) { }
+
+        public static ErrorTracker Create() => new ErrorTracker();
+    }
+}

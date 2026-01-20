@@ -123,11 +123,11 @@
             this.dtpFacturation.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpFacturation.Location = new System.Drawing.Point(400, 50);
             this.dtpFacturation.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpFacturation.MinDate = System.DateTime.Today;
+            this.dtpFacturation.MinDate = new System.DateTime(((long)(0)));
             this.dtpFacturation.Name = "dtpFacturation";
             this.dtpFacturation.Size = new System.Drawing.Size(85, 20);
             this.dtpFacturation.TabIndex = 3;
-            this.dtpFacturation.Value = System.DateTime.Today;
+            this.dtpFacturation.Value = new System.DateTime(((long)(0)));
             // 
             // dtpVersement
             // 
@@ -135,11 +135,11 @@
             this.dtpVersement.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpVersement.Location = new System.Drawing.Point(400, 20);
             this.dtpVersement.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpVersement.MinDate = System.DateTime.Today;
+            this.dtpVersement.MinDate = new System.DateTime(((long)(0)));
             this.dtpVersement.Name = "dtpVersement";
             this.dtpVersement.Size = new System.Drawing.Size(85, 20);
             this.dtpVersement.TabIndex = 1;
-            this.dtpVersement.Value = System.DateTime.Today;
+            this.dtpVersement.Value = new System.DateTime(((long)(0)));
             // 
             // lblFacture
             // 

@@ -67,17 +67,15 @@
 			this.dtpDateEnvoi.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
 			this.dtpDateEnvoi.Location = new System.Drawing.Point(15, 75);
 			this.dtpDateEnvoi.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-			this.dtpDateEnvoi.MinDate = System.DateTime.Today;
+			this.dtpDateEnvoi.MinDate = new System.DateTime(((long)(0)));
 			this.dtpDateEnvoi.Name = "dtpDateEnvoi";
 			this.dtpDateEnvoi.Size = new System.Drawing.Size(85, 20);
 			this.dtpDateEnvoi.TabIndex = 3;
-            //Hatim - 2026-01-07
-            this.dtpDateEnvoi.Value = System.DateTime.Today;
-
-            // 
-            // getFileControl1
-            // 
-            this.getFileControl1.Filter = "(*.txt)|*.txt";
+			this.dtpDateEnvoi.Value = new System.DateTime(((long)(0)));
+			// 
+			// getFileControl1
+			// 
+			this.getFileControl1.Filter = "(*.txt)|*.txt";
 			this.getFileControl1.Location = new System.Drawing.Point(15, 30);
 			this.getFileControl1.Name = "getFileControl1";
 			this.getFileControl1.Size = new System.Drawing.Size(500, 22);

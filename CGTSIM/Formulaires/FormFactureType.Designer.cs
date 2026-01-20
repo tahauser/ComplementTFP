@@ -68,13 +68,11 @@
             this.dtpCreation2.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpCreation2.Location = new System.Drawing.Point(15, 75);
             this.dtpCreation2.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpCreation2.MinDate = System.DateTime.Today;
+            this.dtpCreation2.MinDate = new System.DateTime(((long)(0)));
             this.dtpCreation2.Name = "dtpCreation2";
             this.dtpCreation2.Size = new System.Drawing.Size(85, 20);
             this.dtpCreation2.TabIndex = 3;
-            //Hatim - 2026-01-07 - Start
-            this.dtpCreation2.Value = System.DateTime.Today;
-            //Hatim - 2026-01-07 - End
+            this.dtpCreation2.Value = new System.DateTime(((long)(0)));
             // 
             // dtpCreation1
             // 
@@ -82,11 +80,11 @@
             this.dtpCreation1.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpCreation1.Location = new System.Drawing.Point(15, 35);
             this.dtpCreation1.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpCreation1.MinDate = System.DateTime.Today;
+            this.dtpCreation1.MinDate = new System.DateTime(((long)(0)));
             this.dtpCreation1.Name = "dtpCreation1";
             this.dtpCreation1.Size = new System.Drawing.Size(85, 20);
             this.dtpCreation1.TabIndex = 1;
-            this.dtpCreation1.Value = System.DateTime.Today;
+            this.dtpCreation1.Value = new System.DateTime(((long)(0)));
             // 
             // lblPhysique
             // 

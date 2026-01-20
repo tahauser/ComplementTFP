@@ -81,22 +81,14 @@ namespace Tracking
                 // Si le contrôle 'subCtrl' a des enfants on rappelle la méthode sur le parent
                 if (subCtrl.HasChildren && !(subCtrl is DataGridView || subCtrl is UserControl))
                     AddTracking(subCtrl);
-                else
-{
-    // Generic tracking assignment without referencing custom control assemblies
-    try
-    {
-        var t = subCtrl.GetType();
-        var pi = t.GetProperty("Tracking", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance);
-        if (pi != null && pi.CanWrite)
-            pi.SetValue(subCtrl, errTrack, null);
-    }
-    catch { }
-}
+                else if (subCtrl.GetType() == typeof(CustomControl.FormattedTextBox))
+                    ((CustomControl.FormattedTextBox)subCtrl).Tracking = errTrack;
+                else if (subCtrl.GetType() == typeof(CustomControl.YearRangeInput))
+                    ((CustomControl.YearRangeInput)subCtrl).Tracking = errTrack;
+                else if (subCtrl.GetType() == typeof(CustomDateTimePicker.DateTimePicker))
+                    ((CustomDateTimePicker.DateTimePicker)subCtrl).Tracking = errTrack;
         }
 
 	}
 }
-
-
 

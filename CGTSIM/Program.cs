@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Data.SqlClient;
-using System.Globalization;
 using System.Threading;
 using System.Windows.Forms;
 using Handlers;
@@ -19,27 +18,20 @@ namespace CGTSIM
         /// Point d'entrée principal de l'application.
         /// </summary>
         [STAThread]
+
         static void Main()
         {
 #if !DEBUG
-            // On associe les méthodes pour la gestion des erreurs
-            AppDomain.CurrentDomain.UnhandledException += CurrentDomain_UnhandledException;
-            Application.ThreadException += Application_ThreadException;
+			// On associe les méthodes pour la gestion des erreurs
+			AppDomain.CurrentDomain.UnhandledException += CurrentDomain_UnhandledException;
+			Application.ThreadException += Application_ThreadException;
 #endif
-            // Détermine la source de données (logique existante)
             Connection.ConnectDataSource.GetDefaultDataSource();
 
             short profil = Connection.ConnectApplication.IsValidUser();
 
             if (profil != 0)
             {
-                // Force la culture pour stabiliser les champs date (jj/mm) après migration
-                var culture = new CultureInfo("fr-CA");
-                CultureInfo.DefaultThreadCurrentCulture = culture;
-                CultureInfo.DefaultThreadCurrentUICulture = culture;
-                Thread.CurrentThread.CurrentCulture = culture;
-                Thread.CurrentThread.CurrentUICulture = culture;
-
                 Application.EnableVisualStyles();
                 Application.SetCompatibleTextRenderingDefault(false);
                 Application.Run(new FormMain(profil));
@@ -65,5 +57,7 @@ namespace CGTSIM
             GrabException.ShowExceptionMessage(ex, System.IO.Path.GetTempPath());
             Application.Exit();
         }
+
     }
+
 }

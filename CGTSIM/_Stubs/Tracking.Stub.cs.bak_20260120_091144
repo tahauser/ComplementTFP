@@ -1,0 +1,24 @@
+﻿using System;
+
+namespace Tracking
+{
+  // Minimal stub to satisfy compile-time dependencies in Controls project.
+  // Behavior is NO-OP.
+  public sealed class ErrorTracker
+  {
+    public static class Action
+    {
+      public static readonly string Clear = "Clear";
+      public static readonly string Set   = "Set";
+    }
+
+    public static ErrorTracker ValidationError(string action, string message) { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(string action, Exception ex)   { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(string message)                { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(Exception ex)                  { return new ErrorTracker(); }
+
+    // Support calls where first arg is Tracking.ErrorTracker.Action (typed)
+    public static ErrorTracker ValidationError(object action, string message) { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(object action, Exception ex)   { return new ErrorTracker(); }
+  }
+}

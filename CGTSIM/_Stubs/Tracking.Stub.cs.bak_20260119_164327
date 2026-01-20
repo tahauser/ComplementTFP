@@ -1,0 +1,34 @@
+﻿using System;
+
+namespace Tracking
+{
+    // Compile-time stub only.
+
+    public class ErrorTracker
+    {
+        // The code expects ErrorTracker.Action.Clear / .Set
+        public enum Action
+        {
+            None = 0,
+            Clear = 1,
+            Set = 2,
+            Info = 3,
+            Warn = 4,
+            Accept = 5,
+            Reject = 6
+        }
+
+        public ErrorTracker() { }
+
+        public void ValidationError(string message) { }
+        public void ValidationError(string message, string field) { }
+        public void ValidationError(string message, string field, Action action) { }
+        public void ValidationError(string message, Action action) { }
+
+        public void Track(Exception ex) { }
+        public void Track(string message) { }
+        public void Track(string message, Exception ex) { }
+
+        public static ErrorTracker Create() => new ErrorTracker();
+    }
+}

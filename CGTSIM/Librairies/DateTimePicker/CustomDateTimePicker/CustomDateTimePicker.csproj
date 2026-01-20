@@ -63,7 +63,7 @@
     <Reference Include="System.Data" />
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
-    <ProjectReference Include="..\..\Classes\Classes\Classes.csproj" />
+    <ProjectReference Include="..\..\Controls\Controls\Controls.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="DateTimePicker.cs">

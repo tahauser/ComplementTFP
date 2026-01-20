@@ -59,19 +59,15 @@
 			this.dtpDate.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
 			this.dtpDate.Location = new System.Drawing.Point(15, 35);
 			this.dtpDate.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            // Hatim - Strat
-            this.dtpDate.MinDate = System.DateTime.Today;
-            // Hatim - End
-            this.dtpDate.Name = "dtpDate";
+			this.dtpDate.MinDate = new System.DateTime(((long)(0)));
+			this.dtpDate.Name = "dtpDate";
 			this.dtpDate.Size = new System.Drawing.Size(85, 20);
 			this.dtpDate.TabIndex = 1;
-            // Hatim - Start
-            this.dtpDate.Value = System.DateTime.Today;
-			// Hatim - End
-            // 
-            // lblReference
-            // 
-            this.lblReference.AutoSize = true;
+			this.dtpDate.Value = new System.DateTime(((long)(0)));
+			// 
+			// lblReference
+			// 
+			this.lblReference.AutoSize = true;
 			this.lblReference.Location = new System.Drawing.Point(15, 20);
 			this.lblReference.Name = "lblReference";
 			this.lblReference.Size = new System.Drawing.Size(77, 13);

@@ -1,0 +1,22 @@
+﻿using System;
+
+namespace Tracking
+{
+  public sealed class ErrorTracker
+  {
+    public static class Action
+    {
+      public static readonly string Clear = "Clear";
+      public static readonly string Set   = "Set";
+    }
+
+    public static ErrorTracker ValidationError(string action, string message) { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(string action, Exception ex)   { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(string message)                { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(Exception ex)                  { return new ErrorTracker(); }
+
+    // Overloads when first arg is typed (ex: ErrorTracker.Action.Clear)
+    public static ErrorTracker ValidationError(object action, string message) { return new ErrorTracker(); }
+    public static ErrorTracker ValidationError(object action, Exception ex)   { return new ErrorTracker(); }
+  }
+}

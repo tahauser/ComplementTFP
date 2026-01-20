@@ -1,0 +1,12 @@
+﻿using System;
+
+namespace Tracking
+{
+    // Minimal compile-time stub. Replace with real Tracking assembly when available.
+    public static class ErrorTracker
+    {
+        public static void Track(Exception ex) { }
+        public static void Track(string message) { }
+        public static void Track(string message, Exception ex) { }
+    }
+}

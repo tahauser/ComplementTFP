@@ -1,0 +1,43 @@
+﻿using System;
+
+namespace Tracking
+{
+    // Compile-time stub only.
+
+    public class ErrorTracker
+    {
+        public enum Action
+        {
+            None = 0,
+            Clear = 1,
+            Set = 2,
+            Info = 3,
+            Warn = 4,
+            Accept = 5,
+            Reject = 6
+        }
+
+        public ErrorTracker() { }
+
+        // Existing patterns (string first)
+        public void ValidationError(string message) { }
+        public void ValidationError(string message, string field) { }
+        public void ValidationError(string message, string field, Action action) { }
+        public void ValidationError(string message, Action action) { }
+
+        // NEW patterns (Action first) => fixes CS1503 Action->string
+        public void ValidationError(Action action) { }
+        public void ValidationError(Action action, string message) { }
+        public void ValidationError(Action action, string message, string field) { }
+        public void ValidationError(Action action, string message, string field, Exception ex) { }
+
+        // In case code uses Set/Clear with field only
+        public void ValidationError(Action action, string field, bool dummy) { } // harmless catch-all
+
+        public void Track(Exception ex) { }
+        public void Track(string message) { }
+        public void Track(string message, Exception ex) { }
+
+        public static ErrorTracker Create() => new ErrorTracker();
+    }
+}

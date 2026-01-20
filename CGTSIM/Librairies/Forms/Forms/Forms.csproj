@@ -59,9 +59,6 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\..\Controls\Controls\bin\Debug\Controls.dll</HintPath>
     </Reference>
-    <Reference Include="CustomDateTimePicker">
-      <HintPath>..\..\DateTimePicker\CustomDateTimePicker\bin\Release\CustomDateTimePicker.dll</HintPath>
-    </Reference>
     <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
       <HintPath>..\..\..\..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
     </Reference>
@@ -80,10 +77,6 @@
     <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
     </Reference>
-    <Reference Include="OfficeTools, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\Office\Office\bin\Release\OfficeTools.dll</HintPath>
-    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Drawing" />
@@ -93,6 +86,10 @@
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.Data" />
     <Reference Include="System.Xml" />
+    <Reference Include="OfficeTools">
+      <HintPath>..\..\..\..\..\ComplementsTFP\OfficeTools.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="FormBrowse.cs">
@@ -181,12 +178,6 @@
   </Target>
   -->
   <ItemGroup>
-    <Compile Include="_Stubs\**\*.cs" />
-  </ItemGroup>
-  <ItemGroup>
     <ProjectReference Include="..\..\DateTimePicker\CustomDateTimePicker\CustomDateTimePicker.csproj" />
-  </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\..\Classes\Classes\Classes.csproj" />
   </ItemGroup>
 </Project>

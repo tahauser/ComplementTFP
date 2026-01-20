@@ -171,15 +171,11 @@
             this.dtpNoteDeb.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpNoteDeb.Location = new System.Drawing.Point(265, 75);
             this.dtpNoteDeb.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            // Hatim - Start
-            this.dtpNoteDeb.MinDate = System.DateTime.Today;
-            // Hatim - End
+            this.dtpNoteDeb.MinDate = new System.DateTime(((long)(0)));
             this.dtpNoteDeb.Name = "dtpNoteDeb";
             this.dtpNoteDeb.Size = new System.Drawing.Size(85, 20);
             this.dtpNoteDeb.TabIndex = 7;
-            // Hatim - Start
-            this.dtpNoteDeb.Value = System.DateTime.Today;
-            // Hatim - End
+            this.dtpNoteDeb.Value = new System.DateTime(((long)(0)));
             // 
             // dtpAvisRappelAu
             // 
@@ -187,15 +183,11 @@
             this.dtpAvisRappelAu.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpAvisRappelAu.Location = new System.Drawing.Point(115, 75);
             this.dtpAvisRappelAu.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            // Hatim - Start
-            this.dtpAvisRappelAu.MinDate = System.DateTime.Today;
-            // Hatim - End
+            this.dtpAvisRappelAu.MinDate = new System.DateTime(((long)(0)));
             this.dtpAvisRappelAu.Name = "dtpAvisRappelAu";
             this.dtpAvisRappelAu.Size = new System.Drawing.Size(85, 20);
             this.dtpAvisRappelAu.TabIndex = 5;
-            // Hatim - Start
-            this.dtpAvisRappelAu.Value = System.DateTime.Today;
-            // Hatim - End
+            this.dtpAvisRappelAu.Value = new System.DateTime(((long)(0)));
             // 
             // dtpAvisRappelDu
             // 
@@ -203,15 +195,11 @@
             this.dtpAvisRappelDu.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpAvisRappelDu.Location = new System.Drawing.Point(10, 75);
             this.dtpAvisRappelDu.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            // Hatim - Start
-            this.dtpAvisRappelDu.MinDate = System.DateTime.Today;
-            // Hatim - End
+            this.dtpAvisRappelDu.MinDate = new System.DateTime(((long)(0)));
             this.dtpAvisRappelDu.Name = "dtpAvisRappelDu";
             this.dtpAvisRappelDu.Size = new System.Drawing.Size(85, 20);
             this.dtpAvisRappelDu.TabIndex = 3;
-            // Hatim - Start
-            this.dtpAvisRappelDu.Value = System.DateTime.Today;
-            // Hatim - End
+            this.dtpAvisRappelDu.Value = new System.DateTime(((long)(0)));
             // 
             // grdDetail
             // 

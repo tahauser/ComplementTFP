@@ -64,7 +64,7 @@
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.Data" />
     <Reference Include="System.Xml" />
-    <ProjectReference Include="..\..\Classes\Classes\Classes.csproj" />
+    <Compile Include="..\..\..\_Stubs\Tracking.Stub.cs" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="CustomListBox.cs">

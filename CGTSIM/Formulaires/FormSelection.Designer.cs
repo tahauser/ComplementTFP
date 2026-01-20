@@ -118,11 +118,11 @@
             this.dtpDate.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpDate.Location = new System.Drawing.Point(15, 35);
             this.dtpDate.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpDate.MinDate = System.DateTime.Today;
+            this.dtpDate.MinDate = new System.DateTime(((long)(0)));
             this.dtpDate.Name = "dtpDate";
             this.dtpDate.Size = new System.Drawing.Size(85, 20);
             this.dtpDate.TabIndex = 1;
-            this.dtpDate.Value = System.DateTime.Today;
+            this.dtpDate.Value = new System.DateTime(((long)(0)));
             // 
             // lblMajoration
             // 
@@ -223,11 +223,11 @@
             this.dtpEcheance.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpEcheance.Location = new System.Drawing.Point(95, 35);
             this.dtpEcheance.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpEcheance.MinDate = System.DateTime.Today;
+            this.dtpEcheance.MinDate = new System.DateTime(((long)(0)));
             this.dtpEcheance.Name = "dtpEcheance";
             this.dtpEcheance.Size = new System.Drawing.Size(85, 20);
             this.dtpEcheance.TabIndex = 3;
-            this.dtpEcheance.Value = System.DateTime.Today;
+            this.dtpEcheance.Value = new System.DateTime(((long)(0)));
             // 
             // lblSolde
             // 
@@ -419,11 +419,11 @@
             this.dtpFin.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpFin.Location = new System.Drawing.Point(130, 35);
             this.dtpFin.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpFin.MinDate = System.DateTime.Today;
+            this.dtpFin.MinDate = new System.DateTime(((long)(0)));
             this.dtpFin.Name = "dtpFin";
             this.dtpFin.Size = new System.Drawing.Size(85, 20);
             this.dtpFin.TabIndex = 3;
-            this.dtpFin.Value = System.DateTime.Today;
+            this.dtpFin.Value = new System.DateTime(((long)(0)));
             // 
             // lblDebut
             // 
@@ -440,11 +440,11 @@
             this.dtpDebut.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpDebut.Location = new System.Drawing.Point(15, 35);
             this.dtpDebut.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpDebut.MinDate = System.DateTime.Today;
+            this.dtpDebut.MinDate = new System.DateTime(((long)(0)));
             this.dtpDebut.Name = "dtpDebut";
             this.dtpDebut.Size = new System.Drawing.Size(85, 20);
             this.dtpDebut.TabIndex = 1;
-            this.dtpDebut.Value = System.DateTime.Today;
+            this.dtpDebut.Value = new System.DateTime(((long)(0)));
             // 
             // groupBox6
             // 
@@ -477,11 +477,11 @@
             this.dtpImposition.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpImposition.Location = new System.Drawing.Point(100, 35);
             this.dtpImposition.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpImposition.MinDate = System.DateTime.Today;
+            this.dtpImposition.MinDate = new System.DateTime(((long)(0)));
             this.dtpImposition.Name = "dtpImposition";
             this.dtpImposition.Size = new System.Drawing.Size(85, 20);
             this.dtpImposition.TabIndex = 3;
-            this.dtpImposition.Value = System.DateTime.Today;
+            this.dtpImposition.Value = new System.DateTime(((long)(0)));
             // 
             // lblLotDeb
             // 

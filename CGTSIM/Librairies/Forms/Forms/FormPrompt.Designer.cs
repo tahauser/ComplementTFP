@@ -71,11 +71,11 @@
             this.dtpFrom.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpFrom.Location = new System.Drawing.Point(20, 30);
             this.dtpFrom.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpFrom.MinDate = System.DateTime.Today;
+            this.dtpFrom.MinDate = new System.DateTime(((long)(0)));
             this.dtpFrom.Name = "dtpFrom";
             this.dtpFrom.Size = new System.Drawing.Size(85, 20);
             this.dtpFrom.TabIndex = 1;
-            this.dtpFrom.Value = System.DateTime.Today;
+            this.dtpFrom.Value = new System.DateTime(((long)(0)));
             // 
             // ntbFrom
             // 
@@ -93,11 +93,11 @@
             this.dtpTo.DateFormat = CustomDateTimePicker.DateTimePicker.FormatType.Date;
             this.dtpTo.Location = new System.Drawing.Point(20, 75);
             this.dtpTo.MaxDate = new System.DateTime(9999, 12, 31, 23, 59, 59, 999);
-            this.dtpTo.MinDate = System.DateTime.Today;
+            this.dtpTo.MinDate = new System.DateTime(((long)(0)));
             this.dtpTo.Name = "dtpTo";
             this.dtpTo.Size = new System.Drawing.Size(85, 20);
             this.dtpTo.TabIndex = 6;
-            this.dtpTo.Value = System.DateTime.Today;
+            this.dtpTo.Value = new System.DateTime(((long)(0)));
             // 
             // cboFrom
             // 
@@ -179,4 +179,3 @@
         public CustomControl.NumericTextBox ntbTo;
 	}
 }
-

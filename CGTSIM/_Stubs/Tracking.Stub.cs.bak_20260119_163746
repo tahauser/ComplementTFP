@@ -1,0 +1,25 @@
+﻿using System;
+
+namespace Tracking
+{
+    /// <summary>
+    /// Compile-time stub for legacy Tracking library.
+    /// This must be instantiable because the code uses ErrorTracker as a field/return type.
+    /// Replace with the real Tracking assembly when available.
+    /// </summary>
+    public class ErrorTracker
+    {
+        public ErrorTracker() { }
+
+        // Common patterns: instance methods
+        public void Track(Exception ex) { }
+        public void Track(string message) { }
+        public void Track(string message, Exception ex) { }
+
+        // Common patterns: static entrypoints (optional)
+        public static ErrorTracker Create() => new ErrorTracker();
+        public static void Log(Exception ex) { }
+        public static void Log(string message) { }
+        public static void Log(string message, Exception ex) { }
+    }
+}

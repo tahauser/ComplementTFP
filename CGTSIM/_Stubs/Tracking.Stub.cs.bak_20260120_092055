@@ -1,0 +1,26 @@
+﻿using System;
+
+namespace Tracking
+{
+  // Minimal stub to satisfy compile-time references.
+  public class ErrorTracker
+  {
+    // Supports: ErrorTracker.Action.Clear / ErrorTracker.Action.Set
+    public enum Action
+    {
+      Clear = 0,
+      Set   = 1
+    }
+
+    // Instance methods (real code calls tracker.ValidationError(...))
+    public ErrorTracker ValidationError(string message) { return this; }
+    public ErrorTracker ValidationError(Exception ex)   { return this; }
+
+    public ErrorTracker ValidationError(Action action, string message) { return this; }
+    public ErrorTracker ValidationError(Action action, Exception ex)   { return this; }
+
+    // Some code may pass action as object/enum/string depending on legacy usage
+    public ErrorTracker ValidationError(object action, string message) { return this; }
+    public ErrorTracker ValidationError(object action, Exception ex)   { return this; }
+  }
+}

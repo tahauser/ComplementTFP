@@ -1,0 +1,636 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BC871371-8153-4157-B4A2-ADF0D2EBE5E5}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CGTSIM</RootNamespace>
+    <AssemblyName>Complements</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Dev\Complements - Azure\Deploy\ComplementsTFP\2025-12-13-09h15\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <AutorunEnabled>true</AutorunEnabled>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>true</Prefer32Bit>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>cgtsim.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>547B8331DD847BBA2622FE46840EEC45B77743F6</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>ComplementsTFP_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CommonForms">
+      <HintPath>..\..\..\Librairies\CommonForms\CommonForms\bin\Release\CommonForms.dll</HintPath>
+    </Reference>
+    <Reference Include="eppdftotext">
+      <HintPath>..\..\..\Librairies\ExpertPdf-PdfToText\Bin\eppdftotext.dll</HintPath>
+    </Reference>
+    <Reference Include="Handlers">
+      <HintPath>..\..\..\Librairies\Handlers\Handlers\bin\Release\Handlers.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1000\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="OfficeTools, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Librairies\Office\Office\bin\Release\OfficeTools.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.DirectoryServices.Protocols" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="TableGestion">
+      <HintPath>..\..\..\Librairies\TableGestion\TableGestion\bin\Release\TableGestion.dll</HintPath>
+    </Reference>
+    <Reference Include="WaitWindow, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Librairies\WaitWindow\WaitWindow\bin\Release\WaitWindow.dll</HintPath>
+    </Reference>
+    <Reference Include="ZetPDF">
+      <HintPath>..\..\ComplementsTFP\ZetPDF.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="AcrobatTools">
+      <HintPath>..\..\ComplementsTFP\AcrobatTools.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="HtmlReport">
+      <HintPath>..\..\ComplementsTFP\HtmlReport.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PdfSharp">
+      <HintPath>..\..\ComplementsTFP\PdfSharp.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PdfSharp.Charting">
+      <HintPath>..\..\ComplementsTFP\PdfSharp.Charting.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types">
+      <HintPath>..\..\ComplementsTFP\Microsoft.SqlServer.Types.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms.Ribbon35">
+      <HintPath>..\..\ComplementsTFP\System.Windows.Forms.Ribbon35.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DataGridViewFormatted">
+      <HintPath>..\..\ComplementsTFP\DataGridViewFormatted.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DataGridViewNumeric">
+      <HintPath>..\..\ComplementsTFP\DataGridViewNumeric.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Classes">
+      <HintPath>..\..\ComplementsTFP\Classes.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Controls">
+      <HintPath>..\..\ComplementsTFP\Controls.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Forms">
+      <HintPath>..\..\ComplementsTFP\Forms.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CustomDateTimePicker">
+      <HintPath>..\..\ComplementsTFP\CustomDateTimePicker.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Abstraite\IAdressage.cs" />
+    <Compile Include="Abstraite\IAffichageRapport.cs" />
+    <Compile Include="Abstraite\IAnalyseText.cs" />
+    <Compile Include="Abstraite\ICourrierCertifie.cs" />
+    <Compile Include="Abstraite\IDeserialisation.cs" />
+    <Compile Include="Abstraite\IExportationDataRoleHarwood.cs" />
+    <Compile Include="Abstraite\IExportationValeurRoleFoncierMtl.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Abstraite\IExtractionDataXml.cs" />
+    <Compile Include="Abstraite\IExtractionRole.cs" />
+    <Compile Include="Abstraite\IExtractionSource.cs" />
+    <Compile Include="Abstraite\IRemoteViewAdressage.cs" />
+    <Compile Include="Abstraite\ITransformPdfToText.cs" />
+    <Compile Include="Complement.cs" />
+    <Compile Include="Concrete\Adressage.cs" />
+    <Compile Include="Concrete\AffichageRapport.cs" />
+    <Compile Include="Concrete\AnalyseText.cs" />
+    <Compile Include="Concrete\CourrierCertifie.cs" />
+    <Compile Include="Concrete\DataGridViewAffichage.cs" />
+    <Compile Include="Concrete\Deserialisation.cs" />
+    <Compile Include="Concrete\ExportationDataRoleHarwood.cs" />
+    <Compile Include="Concrete\ExportationValeurRoleFoncierMtl.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Concrete\ExtractionDataXml.cs" />
+    <Compile Include="Concrete\ExtractionRole.cs" />
+    <Compile Include="Abstraite\IDataGridViewAffichage.cs" />
+    <Compile Include="Concrete\ExtractionSource.cs" />
+    <Compile Include="Concrete\PrintReport.cs" />
+    <Compile Include="Concrete\RemoteViewAdressage.cs" />
+    <Compile Include="Concrete\TransformPdfToText.cs" />
+    <Compile Include="Connection.cs" />
+    <Compile Include="Entite\AdressePostaleSegmentee.cs" />
+    <Compile Include="Entite\AdrIntExt.cs" />
+    <Compile Include="Entite\Analyse.cs" />
+    <Compile Include="Entite\CodeLien.cs" />
+    <Compile Include="Entite\Compte.cs" />
+    <Compile Include="Entite\CourrierCertifie.cs" />
+    <Compile Include="Entite\DepotRole.cs" />
+    <Compile Include="Entite\Dossier.cs" />
+    <Compile Include="Entite\FormatExcelListeHuissier.cs" />
+    <Compile Include="Entite\FraisJudiciaire.cs" />
+    <Compile Include="Entite\Generique.cs" />
+    <Compile Include="Entite\GroupeAnalyse.cs" />
+    <Compile Include="Entite\IndexCertificatPresidentPdf.cs" />
+    <Compile Include="Entite\NoteAnalyse.cs" />
+    <Compile Include="Entite\Role.cs" />
+    <Compile Include="Entite\SommaireRole.cs" />
+    <Compile Include="Entite\TypeUnite.cs" />
+    <Compile Include="Entite\Unite.cs" />
+    <Compile Include="Entite\Valeur.cs" />
+    <Compile Include="Formulaires\FormAnalyseDossierRecouvrement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormAnalyseDossierRecouvrement.Designer.cs">
+      <DependentUpon>FormAnalyseDossierRecouvrement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormChild.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormChild.Designer.cs">
+      <DependentUpon>FormChild.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormDateReleve.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormDateReleve.Designer.cs">
+      <DependentUpon>FormDateReleve.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormDecompteTypeNote.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormDecompteTypeNote.Designer.cs">
+      <DependentUpon>FormDecompteTypeNote.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormDuplicataDocument.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormDuplicataDocument.Designer.cs">
+      <DependentUpon>FormDuplicataDocument.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormExclusionFacture.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormExclusionFacture.Designer.cs">
+      <DependentUpon>FormExclusionFacture.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormExclusionGroupe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormExclusionGroupe.Designer.cs">
+      <DependentUpon>FormExclusionGroupe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormExportationValeurRoleFoncierMtl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormExportationValeurRoleFoncierXml.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormExportationValeurRoleFoncierXml.Designer.cs">
+      <DependentUpon>FormExportationValeurRoleFoncierXml.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormExtractionCourrierCertifie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormExtractionCourrierCertifie.Designer.cs">
+      <DependentUpon>FormExtractionCourrierCertifie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormExtractionRole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormExtractionRole.Designer.cs">
+      <DependentUpon>FormExtractionRole.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormFactureType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormFactureType.Designer.cs">
+      <DependentUpon>FormFactureType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormFactVersemUnique.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormFactVersemUnique.Designer.cs">
+      <DependentUpon>FormFactVersemUnique.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormHorsCanada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormHorsCanada.Designer.cs">
+      <DependentUpon>FormHorsCanada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormIndexageArchive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormIndexageArchive.Designer.cs">
+      <DependentUpon>FormIndexageArchive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormFrais.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormFrais.Designer.cs">
+      <DependentUpon>FormFrais.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormMandatSaisie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormMandatSaisie.Designer.cs">
+      <DependentUpon>FormMandatSaisie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormMembreInternet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormMembreInternet.Designer.cs">
+      <DependentUpon>FormMembreInternet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormPreviewReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormPreviewReport.Designer.cs">
+      <DependentUpon>FormPreviewReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormSelection.Designer.cs">
+      <DependentUpon>FormSelection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormStatistiques.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormStatistiques.Designer.cs">
+      <DependentUpon>FormStatistiques.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormTrouverDossier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormTrouverDossier.Designer.cs">
+      <DependentUpon>FormTrouverDossier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormUsager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormUsager.Designer.cs">
+      <DependentUpon>FormUsager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formulaires\FormVenteImmeuble.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulaires\FormVenteImmeuble.Designer.cs">
+      <DependentUpon>FormVenteImmeuble.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\MesExtensions.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs" />
+    <Compile Include="SqlServerTypes\Loader.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="cgtsim.ico" />
+    <Content Include="ExternalApp\pdftotext.exe">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Gabarits\MembreInternetAn.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Gabarits\MembreInternetFr.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Gabarits\ProprietaireInternetAn.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Gabarits\ProprietaireInternetFr.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Formulaires\FormAnalyseDossierRecouvrement.resx">
+      <DependentUpon>FormAnalyseDossierRecouvrement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormChild.resx">
+      <DependentUpon>FormChild.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormDateReleve.resx">
+      <DependentUpon>FormDateReleve.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormDecompteTypeNote.resx">
+      <DependentUpon>FormDecompteTypeNote.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormDuplicataDocument.resx">
+      <DependentUpon>FormDuplicataDocument.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormExclusionFacture.resx">
+      <DependentUpon>FormExclusionFacture.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormExclusionGroupe.resx">
+      <DependentUpon>FormExclusionGroupe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormExportationValeurRoleFoncierMtl.resx">
+      <DependentUpon>FormExportationValeurRoleFoncierMtl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormExportationValeurRoleFoncierXml.resx">
+      <DependentUpon>FormExportationValeurRoleFoncierXml.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormExtractionCourrierCertifie.resx">
+      <DependentUpon>FormExtractionCourrierCertifie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormExtractionRole.resx">
+      <DependentUpon>FormExtractionRole.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormFactureType.resx">
+      <DependentUpon>FormFactureType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormFactVersemUnique.resx">
+      <DependentUpon>FormFactVersemUnique.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormHorsCanada.resx">
+      <DependentUpon>FormHorsCanada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormIndexageArchive.resx">
+      <DependentUpon>FormIndexageArchive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormFrais.resx">
+      <DependentUpon>FormFrais.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormMandatSaisie.resx">
+      <DependentUpon>FormMandatSaisie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormMembreInternet.resx">
+      <DependentUpon>FormMembreInternet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormSelection.resx">
+      <DependentUpon>FormSelection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormStatistiques.resx">
+      <DependentUpon>FormStatistiques.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormTrouverDossier.resx">
+      <DependentUpon>FormTrouverDossier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormUsager.resx">
+      <DependentUpon>FormUsager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulaires\FormVenteImmeuble.resx">
+      <DependentUpon>FormVenteImmeuble.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\MainReportCertificatsGroupes - Copier.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportListeFrais.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportListeFraisJudiciaires.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\NewRapportCertificatEndos.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportCertificatEndos.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportCertificatIndividuel.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportCertificatGroupeDetail.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportCertificatGroupe.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\MainReportCertificatsGroupes.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportEtatCompteDuGroupe.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\MainReport2.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportCertificat.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportListeTaxes.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportNotesAuDossier1.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportGroupeAnalyseRecouvrement1.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportAnalyseRecouvrement1.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\MainReport1.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\MainReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportAdresse.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportAnalyseRecouvrement.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportFichierBNC.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportFichierDPE.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportGroupeAnalyseRecouvrement.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportNotesAuDossier.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportNoteTest.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportSommaireRole.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rapports\RapportRolePerceptionLot.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="ComplementsTFP_TemporaryKey.pfx" />
+    <None Include="FormatFiles\FichierDPE.fmt" />
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\CGTSIM.Entite.FraisJudiciaire.datasource" />
+    <None Include="Properties\DataSources\CGTSIM.Entite.NoteAnalyse.datasource" />
+    <None Include="Properties\DataSources\CGTSIM.Entite.SommaireRole.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6 %28x86 et x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Librairies\Controls\Controls\Controls.csproj">
+      <Project>{7e78d78d-43e8-437f-862b-41e523bfb082}</Project>
+      <Name>Controls</Name>
+    </ProjectReference>
+    <ProjectReference Include="Librairies\DateTimePicker\CustomDateTimePicker\CustomDateTimePicker.csproj">
+      <Project>{e9ac2479-6035-49b2-9be5-ae9160c8e8a7}</Project>
+      <Name>CustomDateTimePicker</Name>
+    </ProjectReference>
+    <ProjectReference Include="Librairies\Forms\Forms\Forms.csproj">
+      <Project>{6ecfe49a-58a2-42cd-a6c6-3de93a96b9bf}</Project>
+      <Name>Forms</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ItemGroup>
+    <Compile Remove="Formulaires\FormIndexageArchive.cs" />
+  </ItemGroup>
+</Project>

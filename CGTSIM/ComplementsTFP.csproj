@@ -71,30 +71,14 @@
     <SignManifests>true</SignManifests>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="AcrobatTools">
-      <HintPath>..\..\..\Librairies\Acrobat\Acrobat\bin\Release\AcrobatTools.dll</HintPath>
-    </Reference>
-    <Reference Include="Classes">
-      <HintPath>..\..\..\Librairies\Classes\Classes\bin\Release\Classes.dll</HintPath>
-    </Reference>
     <Reference Include="CommonForms">
       <HintPath>..\..\..\Librairies\CommonForms\CommonForms\bin\Release\CommonForms.dll</HintPath>
-    </Reference>
-    <Reference Include="DataGridViewFormatted">
-      <HintPath>..\..\..\Columns\DataGridViewFormatted\DataGridViewFormatted\bin\Release\DataGridViewFormatted.dll</HintPath>
-    </Reference>
-    <Reference Include="DataGridViewNumeric">
-      <HintPath>..\..\..\Columns\DataGridViewNumeric\DataGridViewNumeric\bin\Release\DataGridViewNumeric.dll</HintPath>
     </Reference>
     <Reference Include="eppdftotext">
       <HintPath>..\..\..\Librairies\ExpertPdf-PdfToText\Bin\eppdftotext.dll</HintPath>
     </Reference>
     <Reference Include="Handlers">
       <HintPath>..\..\..\Librairies\Handlers\Handlers\bin\Release\Handlers.dll</HintPath>
-    </Reference>
-    <Reference Include="HtmlReport, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\Librairies\HtmlReport\HtmlReport\bin\Release\HtmlReport.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1000\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
@@ -115,18 +99,9 @@
     <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
     </Reference>
-    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.1016.290\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
-    </Reference>
     <Reference Include="OfficeTools, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\..\..\Librairies\Office\Office\bin\Release\OfficeTools.dll</HintPath>
-    </Reference>
-    <Reference Include="PdfSharp, Version=1.50.5147.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
-      <HintPath>..\packages\PDFsharp.1.50.5147\lib\net20\PdfSharp.dll</HintPath>
-    </Reference>
-    <Reference Include="PdfSharp.Charting, Version=1.50.5147.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
-      <HintPath>..\packages\PDFsharp.1.50.5147\lib\net20\PdfSharp.Charting.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -135,9 +110,6 @@
     <Reference Include="System.Drawing" />
     <Reference Include="System.Web" />
     <Reference Include="System.Windows.Forms" />
-    <Reference Include="System.Windows.Forms.Ribbon35">
-      <HintPath>..\..\..\Librairies\Ribbon\System.Windows.Forms.Ribbon\bin\Release\System.Windows.Forms.Ribbon35.dll</HintPath>
-    </Reference>
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.Data" />
@@ -150,9 +122,57 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\..\..\Librairies\WaitWindow\WaitWindow\bin\Release\WaitWindow.dll</HintPath>
     </Reference>
-    <Reference Include="ZetPDF, Version=1.32.2608.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Debug\ZetPDF.dll</HintPath>
+    <Reference Include="ZetPDF">
+      <HintPath>..\..\ComplementsTFP\ZetPDF.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="AcrobatTools">
+      <HintPath>..\..\ComplementsTFP\AcrobatTools.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="HtmlReport">
+      <HintPath>..\..\ComplementsTFP\HtmlReport.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PdfSharp">
+      <HintPath>..\..\ComplementsTFP\PdfSharp.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PdfSharp.Charting">
+      <HintPath>..\..\ComplementsTFP\PdfSharp.Charting.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types">
+      <HintPath>..\..\ComplementsTFP\Microsoft.SqlServer.Types.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms.Ribbon35">
+      <HintPath>..\..\ComplementsTFP\System.Windows.Forms.Ribbon35.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DataGridViewFormatted">
+      <HintPath>..\..\ComplementsTFP\DataGridViewFormatted.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DataGridViewNumeric">
+      <HintPath>..\..\ComplementsTFP\DataGridViewNumeric.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Classes">
+      <HintPath>..\..\ComplementsTFP\Classes.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Controls">
+      <HintPath>..\..\ComplementsTFP\Controls.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Forms">
+      <HintPath>..\..\ComplementsTFP\Forms.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CustomDateTimePicker">
+      <HintPath>..\..\ComplementsTFP\CustomDateTimePicker.dll</HintPath>
+      <Private>True</Private>
     </Reference>
   </ItemGroup>
   <ItemGroup>
@@ -611,7 +631,12 @@
   </Target>
   -->
   <ItemGroup>
-    <Compile Include="_Stubs\**\*.cs" />
+    <Compile Remove="Formulaires\FormIndexageArchive.cs" />
   </ItemGroup>
-
+  <ItemGroup>
+    <Compile Remove="Formulaires\FormIndexageArchive.Designer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Remove="Formulaires\FormIndexageArchive.resx" />
+  </ItemGroup>
 </Project>
